@@ -1,6 +1,6 @@
 # YAGP GLPI Plugin CHANGELOG
 
-## Unreleased
+## 3.0.5 - 2026-12-31
 ### Bugfixes
 - Auto-close by solution type no longer fails when the More Options plugin is active
 
