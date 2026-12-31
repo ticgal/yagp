@@ -1,5 +1,9 @@
 # YAGP GLPI Plugin CHANGELOG
 
+## Unreleased
+### Bugfixes
+- Auto-close by solution type no longer fails when the More Options plugin is active
+
 ## 3.0.4 - 2026-11-11
 ### Bugfixes
 - Satisfaction expiry automatic action no longer expires surveys in entities without a time limit (duration 0), and reads the survey duration like GLPI does, including inherited entity settings

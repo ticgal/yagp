@@ -637,8 +637,12 @@ JAVASCRIPT;
      */
     public static function autocloseTicket(ITILSolution $solution): bool
     {
+        // itemtype and items_id do not change: they are sent because other plugins (e.g. More Options)
+        // read them from the input in their pre_item_update hook
         $solution->update([
             'id'                => $solution->fields['id'],
+            'itemtype'          => $solution->fields['itemtype'],
+            'items_id'          => $solution->fields['items_id'],
             'status'            => CommonITILValidation::ACCEPTED,
             'date_approval'     => date("Y-m-d H:i:s"),
             'users_id_approval' => $solution->fields['users_id'],
